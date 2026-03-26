@@ -19,7 +19,7 @@ env:
 on:
   workflow_dispatch:
   schedule:
-    - cron: "1 14 * * 5"
+    - cron: "0 0 25 * *"
 
 jobs:
   check:
